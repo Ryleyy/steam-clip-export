@@ -1,0 +1,9 @@
+{
+  "Destination": "\\\\server\\share\\clips",
+  "ClipsRoot": [],
+  "SettleMinutes": 2,
+  "NameFormat": "{game} {date}",
+  "DateFormat": "yyyy-MM-dd HH-mm-ss",
+  "GameSubfolder": false,
+  "StateDir": "%LOCALAPPDATA%\\SteamClipExport"
+}
